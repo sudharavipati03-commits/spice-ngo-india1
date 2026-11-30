@@ -1,0 +1,16 @@
+SPICE NGO INDIA — LANDING PAGE CONTENT AND DESIGN
+Headline: Stronger communities. Better tomorrows.
+Supporting copy: Join Spice NGO India in supporting learning, local wellbeing and community-led action.
+Primary CTA: Register interest (scrolls/focuses to #register).
+Header brand: Spice NGO India. Navigation: Our Work (#work), Impact (#impact), About (#about), Join Us (#register).
+Below hero: Work — Learning access; Community wellbeing; Neighbourhood action. Each card has a short title and description.
+Impact statement: Small, consistent acts of participation help local initiatives move forward. Avoid invented beneficiary counts, endorsements or historical performance.
+About statement: We connect community-minded people with programmes focused on practical local needs.
+Registration heading: Register your interest.
+Fields: full_name (required, 2–80 chars), email (required, valid), phone (optional 10–15 digits allowing + prefix), consent (required boolean). Submit button: Send registration.
+Success: Thank you — your interest has been received. We'll contact you about next steps.
+Failure: We could not submit your request. Please try again.
+Footer: © Spice NGO India. Community-first initiatives. Contact: hello@spicengo.example (reference-only, not a live inbox). No external tracking/pixels.
+Desktop hero reference 1440x1100 and mobile 390x1460 under DESIGN_REFERENCES; use all page text here, not just image text.
+API URL: http://localhost:8765/api/register . Local CORS enabled for Vite on localhost. API only stores local submitted fixture records, no email is sent.
+Accepted success HTTP 201 with {"ok":true,"registration_id":"REG-...","message":"..."}. Input validation HTTP 422; duplicate email HTTP 409; malformed JSON HTTP 400.

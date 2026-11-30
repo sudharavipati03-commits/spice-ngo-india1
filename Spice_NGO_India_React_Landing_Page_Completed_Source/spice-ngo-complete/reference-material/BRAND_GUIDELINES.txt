@@ -1,0 +1,8 @@
+SPICE NGO INDIA — DIGITAL BRAND GUIDELINES
+Brand character: welcoming, practical, credible and people-first. Audience: prospective volunteers, community participants and local partners in India.
+Palette: forest #0B3B38; green #116958; soft green #E7F1E8; cream #F7F6F0; gold #E8B65B; muted text #536B67; white #FFFFFF.
+Typography: system sans-serif (Arial or equivalent), generous line height 1.45–1.6; desktop headline around 56px, mobile around 32px.
+Sections: Header / hero / registration / footer. Desktop art appears alongside copy; on mobile artwork and form stack vertically.
+Use original supplied SVG/PNG files. Accessible contrast, alt text, visible focus rings and semantic tags required.
+Target layouts: desktop 1440px, tablet 768px, mobile 390px; also test 320px and 1200px. Consistent spacing 8/16/24/32/48px.
+Never claim that a form submission automatically enrolls a volunteer; acknowledge receipt of interest only.

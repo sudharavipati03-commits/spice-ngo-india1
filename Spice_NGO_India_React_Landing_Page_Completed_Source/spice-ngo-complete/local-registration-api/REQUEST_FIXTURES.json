@@ -1,0 +1,20 @@
+{
+  "valid": {
+    "full_name": "Asha Nair",
+    "email": "asha.nair@example.test",
+    "phone": "+919876543210",
+    "consent": true
+  },
+  "missing_consent": {
+    "full_name": "Asha Nair",
+    "email": "asha.nair@example.test",
+    "phone": "",
+    "consent": false
+  },
+  "invalid_email": {
+    "full_name": "Asha Nair",
+    "email": "invalid",
+    "phone": "",
+    "consent": true
+  }
+}

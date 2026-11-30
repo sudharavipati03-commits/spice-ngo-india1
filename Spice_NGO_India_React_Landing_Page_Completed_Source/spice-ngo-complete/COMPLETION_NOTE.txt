@@ -1,0 +1,31 @@
+SPICE NGO INDIA — COMPLETION NOTE
+Job ID: nrTcLrWbPS3SICsuXx69
+Assignment Ref: ds8ASLDJanckGEt749Ay0qLL0g72_nrTcLrWbPS3SICsuXx69
+
+IMPLEMENTED
+- React/Vite application with reusable Header, Hero, Work, RegistrationForm and Footer functional components.
+- Semantic HTML sections and accessible labels, focus states, skip link, status messages and responsive mobile navigation.
+- CSS Modules for each component; no inline style objects.
+- Supplied SVG brand artwork used in the hero; supplied PNG alternatives retained in public/assets.
+- Controlled registration form with client-side name, email, optional phone and consent validation.
+- POST /api/register integration and handling for HTTP 201, 409, 422 and connection/other failures.
+- Work, Impact and About copy follows the supplied content specification. No unsupported impact statistics or automatic-enrolment claims.
+- Local API and setup documentation included.
+
+VERIFICATION ACTUALLY PERFORMED
+- Local API health endpoint returned HTTP 200.
+- Valid API registration returned HTTP 201.
+- Repeating the same email returned HTTP 409 duplicate_email.
+- Invalid email returned HTTP 422 validation_failed.
+- Source structure and required component/CSS module files were created.
+- All JavaScript/JSX files passed a TypeScript transpile syntax check.
+- All six CSS stylesheets passed PostCSS parsing.
+
+NOT VERIFIED / REMAINING BEFORE FINAL PUBLIC SUBMISSION
+- `npm install` could not complete in this environment because package installation timed out; therefore `npm run build` has NOT been verified here.
+- Browser rendering at 320px, 390px, 768px, 1200px and 1440px has NOT been independently executed.
+- Chrome/Firefox/Edge console checks, keyboard interaction testing and Lighthouse score have NOT been measured. No score is claimed.
+- A public production registration API has NOT been supplied. The provided API is local-only and does not send email. Configure and test an approved HTTPS API using VITE_API_BASE_URL before public registrations.
+- GitHub push, live deployment and Google Drive reviewer sharing have NOT been performed.
+
+Do not mark the remaining QA cases as passed without running them. The local test API stores submissions in local SQLite; use synthetic test data only.
